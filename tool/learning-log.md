@@ -39,6 +39,8 @@
   * change kaboom setup from NPM to CDN
   * trying to add my own sprite to the game but it cant find it (maybe the sprite need to be in the same file as the Kaboom folder?)
   * I finally added a rock to the game 😭 (not the best color choice for it huh) ok i changed it to the grass block for now
+  * i went back in my learning log and decided to make the scale for my grass block 2 of right because it was just way too small to see overall
+  * now my grass block can walk this is so goofy lol
 <!-- 
 * Links you used today (websites, videos, etc)
 * Things you tried, progress you made, etc
