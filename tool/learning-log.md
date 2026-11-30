@@ -34,7 +34,9 @@
 * started setting up my files and everything
 * im try to start coding in there soon
 * i'm still learning on how to make movement and how to load the sprite into my code (soon)
-  
+
+  ### 11/29/2026
+  * change kaboom setup from NPM to CDN
 <!-- 
 * Links you used today (websites, videos, etc)
 * Things you tried, progress you made, etc
