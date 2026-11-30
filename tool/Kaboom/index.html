@@ -1,0 +1,33 @@
+<script type="module">
+
+// import kaboom.js
+import kaboom from "https://unpkg.com/kaboom@3000.0.1/dist/kaboom.mjs";
+
+// initialize kaboom context
+kaboom();
+loadSprite("rock", "/sprites/rock.png")
+loadSprite("grass", "/sprites/grass.png")
+const Speed= 300
+const player = add([
+	sprite("grass"),
+    scale(2),
+	pos(center()),
+    
+])
+onKeyDown("left", () => {
+	
+	player.move(-Speed, 0)
+})
+
+onKeyDown("right", () => {
+	player.move(Speed, 0)
+})
+
+onKeyDown("up", () => {
+	player.move(0, -Speed)
+})
+
+onKeyDown("down", () => {
+	player.move(0, Speed)
+})
+</script>
