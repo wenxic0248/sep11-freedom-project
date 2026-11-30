@@ -38,7 +38,7 @@
   ### 11/29/2026
   * change kaboom setup from NPM to CDN
   * trying to add my own sprite to the game but it cant find it (maybe the sprite need to be in the same file as the Kaboom folder?)
-  * I finally added a rock to the game 😭 (not the best color choice for it huh
+  * I finally added a rock to the game 😭 (not the best color choice for it huh) ok i changed it to the grass block for now
 <!-- 
 * Links you used today (websites, videos, etc)
 * Things you tried, progress you made, etc
