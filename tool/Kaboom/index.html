@@ -5,14 +5,31 @@ import kaboom from "https://unpkg.com/kaboom@3000.0.1/dist/kaboom.mjs";
 
 // initialize kaboom context
 kaboom();
-loadSprite("rock", "/sprites/rock.png")
-loadSprite("grass", "/sprites/grass.png")
-const Speed= 300
+loadSprite("rock","./sprites/rock.png")
+loadSprite("grass","./sprites/grass.png")
+
+addLevel([
+    "   ",
+    "   ",
+    "   ",
+	 "   ",
+    "   ",
+    "   ",
+    "xxxxx",
+], {
+    tileWidth: 20,
+    tileHeight: 10,
+    tiles: {
+        "x": () => [
+            sprite("grass")
+        ],
+		},
+});
+const Speed = 300
 const player = add([
 	sprite("grass"),
     scale(2),
-	pos(center()),
-    
+	pos(center()),  
 ])
 onKeyDown("left", () => {
 	
