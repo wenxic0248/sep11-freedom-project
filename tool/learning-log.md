@@ -41,7 +41,15 @@
   * I finally added a rock to the game 😭 (not the best color choice for it huh) ok i changed it to the grass block for now
   * i went back in my learning log and decided to make the scale for my grass block 2 of right because it was just way too small to see overall
   * now my grass block can walk this is so goofy lol
+ 
+  ### 12/6/2026
+  * added the "floor" to my game i guess making a map needs more work 😭
+  * added like 5 grass blocks took like too long (cuz the guide im using is using a older code so i when tried to use the example of that it doesn't do anything sadly
+  * im hopefully figure the scaling on these blocks to make a make a map that my character could walk on
+  * maybe the isobstacle code in kaboom.js website could help me
+    
 <!-- 
+
 * Links you used today (websites, videos, etc)
 * Things you tried, progress you made, etc
 * Challenges, a-ha moments, etc
