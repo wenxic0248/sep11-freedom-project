@@ -47,6 +47,12 @@
   * added like 5 grass blocks took like too long (cuz the guide im using is using a older code so i when tried to use the example of that it doesn't do anything sadly
   * im hopefully figure the scaling on these blocks to make a make a map that my character could walk on
   * maybe the isobstacle code in kaboom.js website could help me
+
+
+	### 12/13/2026
+* im just keep this week simple and try to add collision to these small blocks and maybe fix the size later
+* added collision kinda in the beta rn the rock's collision is mad buggy like it's work but also kinda doesn't
+* need to learn how to change how big a collision hitbox is cuz it's more like a barrier around the object than a Collison as of right now
     
 <!-- 
 
