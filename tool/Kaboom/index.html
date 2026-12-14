@@ -30,7 +30,18 @@ const player = add([
 	sprite("grass"),
     scale(2),
 	pos(center()),  
+    area(),
+    body(),
 ])
+
+add([
+	sprite("rock"),
+	pos(100,100),
+    area(),
+	body({ isStatic: true }),
+    
+])
+
 onKeyDown("left", () => {
 	
 	player.move(-Speed, 0)
