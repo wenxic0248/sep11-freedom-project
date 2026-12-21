@@ -24,6 +24,26 @@ onKeyDown("down", () => {
 
 
 ```
+### EDP
+Because this was a pretty fast year and we learned the hang of JavaScript pretty quickly I'm on step 5-6 of the EDP because right now i'm currently attempting to make a game that going to solve this problem of kids not paying attention to learning math because it's kind of boring just look at a bunch of numbers and changing it by adding , subtracting or dividing or multiplying it, i see this pretty often in some of my math classes where students just dont find the lesson fun or interactive enough that they just start spacing out, this is why im making this and im also testing this game in the meanwhile to see how it could function as of coding it
+
+
+### Skills
+
+### Embracing failure
+Even though my code right now is like pretty bad because of all the mistakes im making on collision and the scaling of blocks, im not simply going to give up over that failure that's what makes me keep wanting to code something new that i could learn everything embracing these failures help me keep coding and it's fine you make mistakes or things don't go your way not everything in life is going to work with only 1 try.
+
+### Attention to detail
+while using kaboom i just find that make even 1 small typo could make your whole game stop working and give you a blue screen error but at least it tells you what's wrong like say you didn't define something or they dont know where this sprite img is coming from so it's give the blue screen 
+
+
+### Debugging
+when i was first making my sprite i was so confused on why it gave me the blue screen and said that this wasn't defined but i eventually realized that the sprite folder with my sprite images needed to be in the same folder as my code so it could actually find the folder where my images lived and actually use them so i finally got that to work pretty quickly
+
+And i just want to thank you for reading this once again byee
+-Wen Xi
+
+
 [Previous](entry01.md) | [Next](entry03.md)
 
 [Home](../README.md)
